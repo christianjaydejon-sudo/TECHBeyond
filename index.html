@@ -1,34 +1,42 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css">
+
     <title>TECHBeyond - Interesting Technology Facts</title>
 </head>
 
 <body>
+<div class="page">
 
-    <header>
-        <h1>TECHBeyond</h1>
-        <p>Discover the Technology You Never Knew Existed.</p>
+    <header class="site-header">
+        <h1 class="site-title">TECHBeyond</h1>
+        <p class="hero-text">Discover the Technology You Never Knew Existed.</p>
     </header>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#facts">Technology Facts</a>
-        <a href="#popular">Popular Topics</a>
-        <a href="#conclusion">Conclusion</a>
-        <a href="#about">About</a>
+    <nav class="site-nav">
+        <a class="site-nav__link site-nav__link--active" href="#home">Home</a>
+        <a class="site-nav__link" href="#facts">Technology Facts</a>
+        <a class="site-nav__link" href="#popular">Popular Topics</a>
+        <a class="site-nav__link" href="#conclusion">Conclusion</a>
+        <a class="site-nav__link" href="#about">About</a>
     </nav>
 
-    <main>
+    <main class="content">
 
-        <section id="home">
-            <h2>Introduction</h2>
+        <section id="home" class="intro">
+            <h2 class="section-title">Introduction</h2>
 
-            <p>
+            <p class="intro__text">
                 Technology has become an important part of our everyday
                 lives, but there are many interesting things about it
                 that most people don't know. From the hidden history of
@@ -42,13 +50,13 @@
             </p>
         </section>
 
-        <section id="facts">
-            <h2>5 Interesting Technology Facts You Probably Didn't Know</h2>
+        <section id="facts" class="facts">
+            <h2 class="section-title section-title--star">5 Interesting Technology Facts You Probably Didn't Know</h2>
 
-            <article>
-                <h3>1. QR Codes Were Originally Created for the Automotive Industry</h3>
+            <article class="fact-card">
+                <h3 class="fact-card__title">1. QR Codes Were Originally Created for the Automotive Industry</h3>
 
-                <p>
+                <p class="fact-card__text">
                     Most people recognize QR codes as something used
                     for digital payments, restaurant menus, and website
                     links. However, QR codes were originally developed
@@ -61,18 +69,18 @@
                     could hold more data and be scanned quickly.
                 </p>
 
-                <figure>
+                <figure class="fact-card__figure">
                     <img src="Images/QR code.jpg"
                          alt="A black and white QR code that stores digital information">
 
-                    <figcaption>
+                    <figcaption class="fact-card__caption">
                         QR codes were originally developed for automotive manufacturing.
                     </figcaption>
                 </figure>
 
-                <h4>Why is this interesting?</h4>
+                <h4 class="fact-card__subtitle">Why is this interesting?</h4>
 
-                <p>
+                <p class="fact-card__text">
                     Something we commonly use to pay for food or access
                     websites actually started as a solution to a problem
                     in car manufacturing. It is a good example of how
@@ -80,15 +88,15 @@
                     might not have originally expected.
                 </p>
 
-                <a href="https://blog.hubspot.com/blog/tabid/6307/bid/16088/everything-a-marketer-should-know-about-qr-codes.aspx">
+                <a class="fact-card__link" href="https://blog.hubspot.com/blog/tabid/6307/bid/16088/everything-a-marketer-should-know-about-qr-codes.aspx">
                     Learn more about QR codes
                 </a>
             </article>
 
-            <article>
-                <h3>2. Bluetooth Was Named After an Ancient King</h3>
+            <article class="fact-card">
+                <h3 class="fact-card__title">2. Bluetooth Was Named After an Ancient King</h3>
 
-                <p>
+                <p class="fact-card__text">
                     Bluetooth is a familiar technology that allows
                     smartphones, computers, speakers, and headphones
                     to connect wirelessly. But its name actually comes
@@ -102,18 +110,18 @@
                     Surprisingly, the temporary name became permanent.
                 </p>
 
-                <figure>
+                <figure class="fact-card__figure">
                     <img src="Images/Bluetooth logo.jpg"
                          alt="The Bluetooth logo representing wireless technology used to connect devices">
 
-                    <figcaption>
+                    <figcaption class="fact-card__caption">
                         The Bluetooth name is connected to an ancient king.
                     </figcaption>
                 </figure>
 
-                <h4>Why is this interesting?</h4>
+                <h4 class="fact-card__subtitle">Why is this interesting?</h4>
 
-                <p>
+                <p class="fact-card__text">
                     Many people think Bluetooth is an abbreviation
                     or a technical term, but it is actually connected
                     to history. Even its logo has a historical
@@ -121,15 +129,15 @@
                     representing the king's initials.
                 </p>
 
-                <a href="https://1000logos.net/bluetooth-logo/">
+                <a class="fact-card__link" href="https://1000logos.net/bluetooth-logo/">
                     Learn more about the Bluetooth logo
                 </a>
             </article>
 
-            <article>
-                <h3>3. The First Computer Mouse Was Made of Wood</h3>
+            <article class="fact-card">
+                <h3 class="fact-card__title">3. The First Computer Mouse Was Made of Wood</h3>
 
-                <p>
+                <p class="fact-card__text">
                     Today, computer mice are available in different
                     shapes, sizes, and designs. Some are wireless,
                     while others are designed for gaming and
@@ -143,18 +151,18 @@
                     to make interacting with computers easier.
                 </p>
 
-                <figure>
+                <figure class="fact-card__figure">
                     <img src="Images/Mouse.jpg"
                          alt="An early wooden computer mouse developed in the 1960s, featuring a simple wooden case and a single button">
 
-                    <figcaption>
+                    <figcaption class="fact-card__caption">
                         The first computer mouse had a wooden case and one button.
                     </figcaption>
                 </figure>
 
-                <h4>Why is this interesting?</h4>
+                <h4 class="fact-card__subtitle">Why is this interesting?</h4>
 
-                <p>
+                <p class="fact-card__text">
                     It is surprising to think that a device used by
                     millions of people today started as a simple
                     wooden invention. This shows how technology can
@@ -162,15 +170,15 @@
                     into tools that become part of everyday life.
                 </p>
 
-                <a href="https://www.darpa.mil/about/innovation-timeline/first-computer-mouse">
+                <a class="fact-card__link" href="https://www.darpa.mil/about/innovation-timeline/first-computer-mouse">
                     Learn more about the first computer mouse
                 </a>
             </article>
 
-            <article>
-                <h3>4. Computers Understand Information Through Only Two Digits</h3>
+            <article class="fact-card">
+                <h3 class="fact-card__title">4. Computers Understand Information Through Only Two Digits</h3>
 
-                <p>
+                <p class="fact-card__text">
                     Computers can display colorful pictures, play music,
                     run games, and process complicated information.
                     However, deep inside their electronic systems,
@@ -183,18 +191,18 @@
                     videos, and other forms of information.
                 </p>
 
-                <figure>
+                <figure class="fact-card__figure">
                     <img src="Images/Binary Code.jpg"
                          alt="A computer processor surrounded by rows of binary digits, zeros and ones">
 
-                    <figcaption>
+                    <figcaption class="fact-card__caption">
                         Computers use combinations of zeros and ones to represent information.
                     </figcaption>
                 </figure>
 
-                <h4>Why is this interesting?</h4>
+                <h4 class="fact-card__subtitle">Why is this interesting?</h4>
 
-                <p>
+                <p class="fact-card__text">
                     It is amazing that something as powerful as a
                     modern computer relies on only two basic digits.
                     Every time we watch a video, open an application,
@@ -202,15 +210,15 @@
                     represented through combinations of zeros and ones.
                 </p>
 
-                <a href="https://www.istockphoto.com/photos/binary-code">
+                <a class="fact-card__link" href="https://www.istockphoto.com/photos/binary-code">
                     View binary code images
                 </a>
             </article>
 
-            <article>
-                <h3>5. GPS Can Determine Your Location Without Mobile Internet</h3>
+            <article class="fact-card">
+                <h3 class="fact-card__title">5. GPS Can Determine Your Location Without Mobile Internet</h3>
 
-                <p>
+                <p class="fact-card__text">
                     Many people assume that GPS requires an internet
                     connection to determine their location. However,
                     GPS works differently. GPS receivers obtain
@@ -223,18 +231,18 @@
                     searching for places.
                 </p>
 
-                <figure>
+                <figure class="fact-card__figure">
                     <img src="Images/GPS.jpg"
                          alt="GPS satellites transmitting signals toward a smartphone on Earth to help determine its location">
 
-                    <figcaption>
+                    <figcaption class="fact-card__caption">
                         GPS satellites help devices determine their location.
                     </figcaption>
                 </figure>
 
-                <h4>Why is this interesting?</h4>
+                <h4 class="fact-card__subtitle">Why is this interesting?</h4>
 
-                <p>
+                <p class="fact-card__text">
                     This explains why some navigation devices can
                     still determine their location even without
                     an internet connection. It also shows that GPS
@@ -243,17 +251,17 @@
                     used together.
                 </p>
 
-                <a href="https://archive.gps.gov/support/user/mapfix/devices-and-maps/">
+                <a class="fact-card__link" href="https://archive.gps.gov/support/user/mapfix/devices-and-maps/">
                     Learn more about GPS devices and maps
                 </a>
             </article>
 
-    
+        </section>
 
-        <section id="conclusion">
-            <h2>Conclusion</h2>
+        <section id="conclusion" class="conclusion">
+            <h2 class="section-title">Conclusion</h2>
 
-            <p>
+            <p class="conclusion__text">
                 Technology is full of interesting discoveries that
                 are often overlooked because we use these inventions
                 every day without thinking about their origins or
@@ -271,8 +279,8 @@
 
     </main>
 
-    <footer id="about">
-        <h2>About TECHBeyond</h2>
+    <footer id="about" class="site-footer">
+        <h2 class="footer-title">About TECHBeyond</h2>
 
         <p>
             TECHBeyond is a blog that explores lesser-known
@@ -282,6 +290,7 @@
         <p>Contact | Privacy Policy</p>
     </footer>
 
+</div>
 </body>
 
 </html>
