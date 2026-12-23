@@ -125,7 +125,7 @@ a:focus-visible {
   text-decoration: underline;
 }
 
-.site-nav__link--active {
+.site-nav__link--active:hover {
   text-decoration: underline;
 }
 
@@ -143,17 +143,7 @@ a:focus-visible {
   color: var(--color-on-brand);
   border: 0.25rem solid var(--color-accent);
   border-radius: var(--radius);
-  background:
-    radial-gradient(ellipse 18% 11% at 78% 52%, transparent 80%, rgba(220, 225, 255, 0.9) 85%, rgba(160, 170, 230, 0.7) 92%, transparent 97%),
-    radial-gradient(circle at 78% 52%, #eef7fc 2%, #b4d9f0 8%, #6fb0dd 13%, #4d86bb 15%, transparent 15.4%),
-    radial-gradient(2px 2px at 12% 18%, #ffffff 50%, transparent 51%),
-    radial-gradient(2px 2px at 35% 82%, #ffffff 50%, transparent 51%),
-    radial-gradient(3px 3px at 62% 14%, #ffffff 50%, transparent 51%),
-    radial-gradient(2px 2px at 90% 30%, #ffffff 50%, transparent 51%),
-    radial-gradient(3px 3px at 93% 78%, #ffffff 50%, transparent 51%),
-    radial-gradient(2px 2px at 55% 70%, #ffffff 50%, transparent 51%),
-    linear-gradient(115deg, #070b26 0%, #1b1f5e 40%, #0c1038 100%);
-  background-repeat: no-repeat;
+ background: url("Images/saturn.png") center / cover no-repeat #0c1038;
 }
 
 .intro,
